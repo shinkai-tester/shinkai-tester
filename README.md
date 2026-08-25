@@ -17,7 +17,7 @@
   <a href="https://www.linkedin.com/in/aleksandra-klimantova">
     <img src="https://img.shields.io/badge/LinkedIn-553c9a?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:alexandra.klimantowa@gmail.com">
+  <a href="mailto:alinlaegnor@gmail.com">
     <img src="https://img.shields.io/badge/Email-8b5cf6?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://t.me/alin_laegnor">
