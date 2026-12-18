@@ -26,7 +26,7 @@ I work on Kotlin Build Tools and the Build Tools API, focusing on compiler integ
 
 ## 🌱 Open-source contributions
 
-### Kotlin & IntelliJ Platform
+### Kotlin
 
 - [Kotlin — Commits](https://github.com/JetBrains/kotlin/commits/master/?author=shinkai-tester)
 - [Kotlin — Pull Requests](https://github.com/JetBrains/kotlin/pulls?q=is%3Apr+author%3Ashinkai-tester)
